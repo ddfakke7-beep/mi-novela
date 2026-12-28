@@ -80,6 +80,7 @@ Las carpetas FIN, DREAM, UMBRAL y NEXUS se retiraron de la rama principal despu�
 ## 8. Novelas independientes
 
 - [EL MUNDO QUE SE NEGÓ A TERMINAR](EL_MUNDO_QUE_SE_NEGO_A_TERMINAR/README.md): desarrollo literario independiente basado en la historia y el lore de JUEGOS. JUEGOS permanece intacto; esta carpeta desarrolla la novela, sus arcos, giros y continuidad.
+- [Nueva web novel](NUEVA_WEB_NOVEL/README.md): espacio independiente para una obra nueva. La premisa y el título están pendientes; se puede comenzar con una idea breve y desarrollar el resto de forma autónoma.
 
 ## 9. Catálogo narrativo recuperado
 
